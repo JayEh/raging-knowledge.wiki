@@ -21,6 +21,8 @@ Place your .txt files into the 'Documents' folder. This is where RAGing Knowledg
 
 Once you've populated the 'Documents' folder, launch the app and navigate to the 'Settings' screen. This is where you'll generate embeddings for your documents. If a document's row is red, it's waiting for you to create its embeddings. Once the embeddings are created, the row will turn green, indicating your document is ready to be queried.
 
+Curious about how embeddings work? [Learn more!](https://github.com/JayEh/raging-knowledge/wiki/Understanding-Embeddings-and-Vector-Search-in-RAGing-Knowledge)
+
 <h2>Step 4: Your First Query</h2>
 
 It's time for the exciting part! On the home screen, you'll find a text area for typing your questions. Craft your first query and hit the 'Send' button. RAGing Knowledge will delve into your documents, retrieve relevant information, and present you with a comprehensive answer.
