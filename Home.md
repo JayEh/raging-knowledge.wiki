@@ -4,7 +4,7 @@ Welcome to the future, knowledge explorer! We're thrilled you've chosen RAGing K
 
 <h2>Step 1: OpenAI API Key</h2>
 
-To begin, you'll need an OpenAI API key. While our application is free to use, employing the power of OpenAI's GPT-based model does come with its own costs, payable directly to OpenAI. You can acquire your API key [from OpenAI](https://openai.com/policies/usage-policies).
+To begin, you'll need an OpenAI API key. While our application is free to use, employing the power of OpenAI's GPT-based model does come with its own costs, payable directly to OpenAI. You can acquire your API key [from OpenAI](https://platform.openai.com/overview).
 
 Once you have your key, simply copy and paste it into **api_key.txt** file in the application's root folder. This key is your gateway to the advanced capabilities of RAGing Knowledge.
 
